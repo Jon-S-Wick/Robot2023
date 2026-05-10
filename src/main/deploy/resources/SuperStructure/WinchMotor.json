@@ -1,0 +1,14 @@
+{
+    "port": 8,
+    "isInverted": false,
+    "neutralOperation": "BRAKE",
+    "motorType": "BRUSHLESS",
+    "countsPerRevolution": 2048,
+    "motorLimitsConfig": {
+        "lowerLimit": null,
+        "upperLimit": 200,
+        "finalLimits": true
+    },
+    "currentLimit": 40
+    
+}

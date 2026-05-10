@@ -1,0 +1,20 @@
+{
+    "port": 13,
+    "isInverted": true,
+    "neutralOperation": "BRAKE",
+    "motorType": "BRUSHLESS",
+    "countsPerRevolution": 2048,
+    "encoderConfig": {
+        "port": 1,
+        "encoderOffset": 0.16,
+        "countsPerRevolution": 5,
+        "encoderType": "DUTYCYCLE"
+    },
+    "motorLimitsConfig":{
+        "lowerLimit": 0.2645, 
+        "upperLimit": 0.972,
+        "finalLimits": true
+    },
+    "currentLimit": 40
+
+}
